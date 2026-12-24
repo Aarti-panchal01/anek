@@ -21,6 +21,10 @@ You can dub a video into a language you can't read. That is the problem: if a pr
 
 Anek checks every dubbed clip for numbers and names, flags the ones it is unsure about, and leaves the decision to you. Nothing is fixed silently.
 
+![The Anek home page](docs/images/home.png)
+
+> **Status (December 2026):** the website opens, but the hosted server behind the studio is off, so dubbing does not work there. Watch the demo below, or [run it yourself](#run-locally).
+
 ## Demo
 
 
