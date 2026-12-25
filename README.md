@@ -21,6 +21,10 @@ You can dub a video into a language you can't read. That is the problem: if a pr
 
 Anek checks every dubbed clip for numbers and names, flags the ones it is unsure about, and leaves the decision to you. Nothing is fixed silently.
 
+![The Anek home page](docs/images/home.png)
+
+> **Status (December 2026):** the website opens, but the hosted server behind the studio is off, so dubbing does not work there. Watch the demo below, or [run it yourself](#run-locally).
+
 ## Demo
 
 
@@ -237,6 +241,23 @@ anek/
 ├── railway.toml    Railway deploy and health check
 └── pyproject.toml  Python dependencies and pytest settings
 ```
+
+## The story
+
+**Why I built it.** I built it for the Gnani internship challenge in November 2026. A creator can't check a dub in a language they don't read. So Anek checks each clip for lost numbers and names, and points out the ones a person needs to hear.
+
+**What I learned**
+
+- Showing doubt is a feature: "needs you" is better than a silent mistake
+- Translated speech rarely fits the original timing, and that shapes the whole pipeline
+- Practice modes for paid services make the project testable by anyone
+
+**With more time**
+
+- Ask native speakers of each language to rate the results
+- Host the backend again, with a spending limit
+
+**Where it stands.** Finished. The website opens, but the server behind it is no longer hosted, so dubbing doesn't work online. It runs locally in practice mode without any keys.
 
 ## Credits
 

@@ -18,3 +18,4 @@ node_modules/
 .vercel/
 .railway/
 .deploy-secrets.env
+*.egg-info/
