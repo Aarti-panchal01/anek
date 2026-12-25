@@ -263,7 +263,7 @@ anek/
 
 ### Product and design
 
-Anek is built by [Aarti Panchal](https://aarti-panchal.site).
+Anek is built by [Aarti Panchal](https://aarrtiiflux.me).
 
 ### Services
 
